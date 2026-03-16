@@ -9,7 +9,7 @@ import { Component } from '@angular/core';
 
 export class HeaderComponent {
   // Interpolation
-  studentName = 'Anoud';
+  studentName = 'Anoud Alsaidi';
 
   // Property Binding
   profileImage = 'https://img.freepik.com/premium-vector/ramadan-kareem-arabic-lettering-design_876644-493.jpg?semt=ais_hybrid&w=740&q=80';
